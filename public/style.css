@@ -1,0 +1,313 @@
+
+body, html{
+    background-color: whitesmoke;
+   /* background-image: url('./imges/food.jpg');
+    background-size: cover; /* ou contain, dependendo do efeito desejado 
+    background-position: center;
+    background-repeat: no-repeat;*/
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6em;
+    font-family: proxima-nova;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.0rem;
+    letter-spacing: 0em;
+    line-height: 1.8em;
+    text-transform: none;
+    color: #333;
+    padding: 0px;
+    border: 0px;
+    margin: 0px;
+
+}
+#barNav{
+    background-color: whitesmoke!important;   
+    width: 100% !important;   
+    height: 80px;
+    position: fixed;
+    z-index: 10;
+    top: 0px;  
+    padding: 20px;
+   
+}
+#barNav .flexContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+#barNav .flexContainer .logo {
+    width: 200px; /* ajuste conforme necessário */
+    height: auto;
+    margin-right: 10px;
+    border-radius: 15px;
+    
+}
+
+.changeColor{
+    color: #232629 !important;
+    font-size: 1.2rem !important;       
+}
+
+.bodyContainer{
+    display: grid;
+    padding: 30px;
+    margin-top: 5vh;
+}
+
+.bodyContainer .bacgr {
+    border-radius: 20px;
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    background-image: url(./imges/chinese.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+  
+.bodyContainer .bacgr  h1{
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 5rem;
+    width: 100%;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+.bodyContainer .fa-regular{
+    font-size: 5rem;
+    text-align: center;
+  
+}  
+
+.icons{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 80px;
+}
+.icons button{
+    border-radius: 40%; 
+  
+}
+
+.icons button i{
+    font-size: 3rem;
+    color: #333;
+    margin: 5px;    
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    background-color: rgba(51, 51, 51, 0.5);
+    margin-bottom: 0px;    
+    position: relative;
+    top: 10vh;
+    
+}
+.d-flex button{
+    border: 1px solid black;
+}
+.navbar-nav a{
+    border-radius: 10px;
+}
+/*Efects---------------*/
+.navbar-nav a:hover{
+    background-color: rgba(51, 51, 51, 0.5);
+    color: white;
+    transition: 0.1s linear;
+    border-radius: 5px;
+}
+.d-flex button:hover{
+    background-color: rgba(51, 51, 51, 0.5);
+    color: white;
+    transition: 0.1s linear;
+
+}
+.icons  button:hover{
+    box-shadow: 0 5px 25px rgba(1 1 1/90%);  
+}
+.icons button:hover i {
+    color: black;
+}
+
+/*Efects---------------*/
+
+
+@media (max-width: 991px) {
+    #barNav .flexContainer .logo {
+      display: none;
+        
+    }
+    .bodyContainer .bacgr  h1{
+        font-family: "Pacifico", cursive;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 2.5rem;
+        width: 100%;    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    
+       
+}
+
+  
+
+
+
+.blockTree{    
+    display: flex;       
+    align-items: center;
+    justify-content: center; 
+    width: 80vw;
+    height: 40vh;
+    padding: 10%;
+    margin: 10%;
+    margin-top: 5%;
+    font-family: "Noto Sans Hanunoo", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+       
+}
+
+
+
+.blockTree .text .subtitle{ 
+    margin-bottom: 5%;
+    font-family: "Pacifico", cursive;   
+    font-style: normal;
+    font-size: 1.0rem;
+    width: 100%;    
+    display: flex;
+    justify-content: start;
+    align-items: center;
+  
+}
+strong{
+    color: #007074;
+}
+.blockTree .text .homeText, body .aboutDiv, .textAbout{  
+    font-family: "Playwrite IT Moderna", cursive;
+    font-optical-sizing: auto;  
+    font-style: normal;
+    font-size: 0.9rem;
+   
+   
+
+  
+}
+
+
+
+.forms {        
+  padding: 2rem;
+  border-radius: 8px;       
+  
+  max-width: 600px;       
+  width: 100%;   
+  margin-top: 5%; 
+              
+}
+
+.forms h1 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.mb-3 {
+  display: flex;
+  flex-direction: column;  
+  margin-bottom: 1rem;      
+}
+
+.mb-3 label {
+  margin-bottom: 0.5rem;     
+  font-weight: bold;
+}
+
+.mb-3 .box {
+    width: 100%;            
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+button[type="submit"] {
+  background: #007074;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+  
+}
+
+button[type="submit"]:hover {
+  background: #7A7A73;
+}
+
+.bodyText{
+    min-height: 70vh;      
+    display: flex;            
+    justify-content: center;
+    padding: 2rem 1rem;    
+    margin-top: 2rem;   
+    box-sizing: border-box; 
+    
+}
+.aboutDiv {    
+    min-height: 70vh;      
+    display: flex;            
+    justify-content: center;
+    padding: 5rem 1rem;       
+    box-sizing: border-box;   
+    
+}
+.textAbout{
+  margin-top: 5%;
+  display: flex;            
+  align-items: center;
+  flex-direction: column; 
+
+}
+#iconeUser {
+  width: 100vw;  
+  
+  padding: 1.2rem;
+  
+}
+
+
+
+.user{
+  margin-right: 15px;  
+}
+#iconeUser div i{
+   font-size: 50px;  
+   color: #007074; 
+   margin-left: 15px;
+  
+}
+
