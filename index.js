@@ -3,7 +3,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const app = express();
-const port = 4000;
+const port = 3000;
 const pasta = path.dirname(fileURLToPath(import.meta.url));
 
 const posts = [];
